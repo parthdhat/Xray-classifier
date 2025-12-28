@@ -1,0 +1,13 @@
+## 📂 Dataset
+We use the Curated COVID-19 Chest X-ray Dataset.
+
+Download from:
+https://www.kaggle.com/datasets/anasmohammedtahir/covidqu-chest-xray-dataset
+
+After downloading, place it like:
+
+data/
+ └── curated-covid-cxr/
+      ├── train/
+      ├── val/
+      └── test/

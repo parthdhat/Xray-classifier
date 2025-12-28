@@ -1,0 +1,42 @@
+# === OS Files ===
+.DS_Store
+Thumbs.db
+
+# === Python Cache ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# === Virtual Environments ===
+venv/
+.venv/
+env/
+ENV/
+
+# === IDE Stuff ===
+.vscode/
+.idea/
+
+# === Logs ===
+logs/
+*.log
+
+# === Data (don't upload datasets) ===
+data/
+datasets/
+*/data/*
+*/datasets/*
+
+# === Model Files (large files) ===
+*.pth
+*.pt
+*.onnx
+*.tflite
+*.pb
+saved_models/
+checkpoints/
+
+# === Colab temporary ===
+/content/
